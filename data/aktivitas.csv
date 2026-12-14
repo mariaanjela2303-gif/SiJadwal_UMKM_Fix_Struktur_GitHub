@@ -1,4 +1,3 @@
-
 id,nama,predecessor,durasi_cpm,a,m,b
 A,Menentukan konsep produk dan target pasar,,2,1,2,3
 B,Survei bahan baku dan pemasok,A,3,2,3,4
